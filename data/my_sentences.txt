@@ -1,1 +1,65 @@
+Cardinal
+  1. The cardinal is a beautiful and colourful bird.
+  2. It is famous for its bright red feathers.
+  3. The male cardinal has a black face and a red crest.
+  4. The female cardinal is usually brown with reddish touches.
+  5. Cardinals have strong, cone-shaped beaks.
+  6. They mainly eat seeds, fruits, and insects.
+  7. Cardinals are commonly found in gardens, forests, and woodlands.
+American Goldfinch
+  8. The American Goldfinch is a small and colourful bird.
+  9. The male has bright yellow feathers during the breeding season.
+  10. Its wings and tail are black with white markings.
+  11. The female is generally duller in colour than the male.
+  12. It has a short, pointed beak.
+  13. American Goldfinches mainly feed on seeds.
+  14. They are often seen flying in small flocks.
+Indigo Bunting
+  15. The Indigo Bunting is a small songbird.
+  16. The male has beautiful bright blue feathers.
+  17. The female is mostly brown in colour.
+  18. Its beak is short and cone-shaped.
+  19. It feeds mainly on seeds, berries, and insects.
+  20. Indigo Buntings are known for their sweet songs.
+  21. They are commonly found in fields, bushes, and woodland edges.
+White Pelican
+  22. The White Pelican is a large water bird.
+  23. It has beautiful white feathers and a long beak.
+  24. Its beak has a large expandable pouch.
+  25. It uses its pouch to catch and collect fish.
+  26. White Pelicans have long wings and webbed feet.
+  27. They are excellent swimmers.
+  28. They often live near lakes, rivers, and coastal waters.
+White-necked Raven
+  29. The White-necked Raven is a large member of the crow family.
+  30. It has mostly black feathers.
+  31. It has a distinctive white patch on the back of its neck.
+  32. Its beak is large, strong, and curved.
+  33. It is an intelligent and adaptable bird.
+  34. It feeds on insects, small animals, fruits, and food scraps.
+  35. White-necked Ravens are commonly found in parts of eastern and southern Africa.
+Painted Bunting
+  36. The Painted Bunting is one of the most colourful birds in North America.
+  37. The male has a bright blue head.
+  38. Its body has beautiful red and green feathers.
+  39. The female is mainly green in colour
+  40. It has a small, strong beak.
+  41. It feeds on seeds, insects, and other small food items.
+  42. Painted Buntings usually live in bushes and woodland habitats.
+Mallard
+  43. The Mallard is a common type of wild duck.
+  44. The male has a shiny green head.
+  45. It has a yellow bill and a brown chest.
+  46. The female has mottled brown feathers.
+  47. Mallards have webbed feet that help them swim.
+  48. They feed on aquatic plants, seeds, and small insects.
+  49. They are commonly found in ponds, lakes, rivers, and wetlands.
+Horned Puffin
+  50. The Horned Puffin is a beautiful seabird.
+  51. It has a black back and a white belly.
+  52. Its most distinctive feature is its colourful beak
+  53. It has a small horn-like projection above each eye.
+  54. Its feet are bright orange.
+  55. Horned Puffins are excellent swimmers and divers.
+  56. They mainly feed on small fish and marine animals. 
 
