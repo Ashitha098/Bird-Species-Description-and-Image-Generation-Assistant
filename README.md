@@ -1,1 +1,0 @@
-# Bird-Species-Description-and-Image-Generation-Assistant
