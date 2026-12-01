@@ -18,6 +18,7 @@ Claude (Anthropic), used through the Claude app.
 | 2026-12-01 | "done check if it is correct" and follow-up questions about my sentence file | Checks on the file and a fact-check of the raven sentences | Revised the raven sentences |
 | 2026-12-01 | Asked for this log text to copy and paste | Updated wording of this log | This log |
 | 2026-12-01 | "go ahed" (Step 3), then shared the output screenshots | Tokeniser comparison code and interpretation of the results | Step 3 code and (edit: which observations you used) |
+| 2026-12-01 | "go ahead" (Step 4), then shared the outputs | Decoding study code, including the sampler and metrics, and interpretation of the results | Step 4 code; the interpretation as notes for my report |
 
 ## Places where I corrected the AI (at least 2 required)
 
