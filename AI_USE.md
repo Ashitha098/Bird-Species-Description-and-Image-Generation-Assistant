@@ -15,5 +15,4 @@ Claude (Anthropic), used through the Claude app.
 | 2026-12-01 | Asked to create a GitHub repository and commit everything | Drafts of README.md, AI_USE.md and the notebook file | (fill in) |
 
 ## Places where I corrected the AI (at least 2 required)
-
-None recorded yet.
+| 2026-12-01 | "yes" (go-ahead for Step 2) and follow-up questions about my sentence file | Corpus filtering, cleaning and split code; checks and a fact-check of my raven sentences | Step 2 code, including the fix for numbered lines |
