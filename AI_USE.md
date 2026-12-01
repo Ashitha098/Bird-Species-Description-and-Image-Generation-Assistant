@@ -17,6 +17,7 @@ Claude (Anthropic), used through the Claude app.
 | 2026-12-01 | "no u give me" (asked for the 50 sentences) | Declined to write them; gave code to view bird photos | Used no AI-written sentences from this chat |
 | 2026-12-01 | "done check if it is correct" and follow-up questions about my sentence file | Checks on the file and a fact-check of the raven sentences | Revised the raven sentences |
 | 2026-12-01 | Asked for this log text to copy and paste | Updated wording of this log | This log |
+| 2026-12-01 | "go ahed" (Step 3), then shared the output screenshots | Tokeniser comparison code and interpretation of the results | Step 3 code and (edit: which observations you used) |
 
 ## Places where I corrected the AI (at least 2 required)
 
