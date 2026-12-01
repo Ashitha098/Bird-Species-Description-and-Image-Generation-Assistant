@@ -34,7 +34,7 @@ The notebook downloads the data; it is not stored in this repository.
 
 ## How to run
 
-Open `bird_assistant.ipynb` in Google Colab, select a T4 GPU runtime and run all cells.
+Open `Notebooks/Bird_Species_Description_and_Image_GenAi.ipynb` in Google Colab, select a T4 GPU runtime and run all cells.
 
 ## Progress
 
