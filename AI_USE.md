@@ -19,6 +19,9 @@ Claude (Anthropic), used through the Claude app.
 | 2026-12-01 | "go ahead" (Step 4), then shared the outputs | Decoding study code, including the sampler and metrics, and interpretation of the results | Step 4 code; the interpretation as notes for my report |
 | 2026-12-02 | "yes go ahead" (Step 5), then shared the outputs | Fine-tuning code, drafts of the 5 image prompts and interpretation of the results |
 | 2026-12-02 | "go ahead" (Step 6), then shared the outputs | BERT analysis code and interpretation of the results | Step 6 code; the interpretation as notes for my report |
+| 2026-12-02 | "go ahead" (Step 5), then shared the outputs | Fine-tuning code, drafts of the 5 image prompts and interpretation of the results |
+| 2026-12-02 | "go ahead" (Step 6), then shared the outputs | BERT analysis code and interpretation of the results | Step 6 code; the interpretation as notes for my report |
+| 2026-12-02 | "yess go ahead" (Step 7), then shared the grid and class balance | Image preparation code and notes on the results |
 ## Places where I corrected the AI (at least 2 required)
 
 None recorded yet.
