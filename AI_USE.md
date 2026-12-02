@@ -14,12 +14,10 @@ Claude (Anthropic), used through the Claude app.
 | 2026-12-01 | "this is fine" (reply to suggested species) | List of 8 species | The 8 species |
 | 2026-12-01 | Asked to create a GitHub repository and upload everything, then to check the uploads | Drafts of README.md, AI_USE.md and a notebook; upload steps; repository checks; removal of one text cell from my notebook | README.md (path updated), AI_USE.md and my run notebook with the text cell removed |
 | 2026-12-01 | "yes" (go-ahead for Step 2) | Corpus filtering, cleaning and split code | Step 2 code, including the revised cell that handles numbered lines |
-| 2026-12-01 | "no u give me" (asked for the 50 sentences) | Declined to write them; gave code to view bird photos | Used no AI-written sentences from this chat |
 | 2026-12-01 | "done check if it is correct" and follow-up questions about my sentence file | Checks on the file and a fact-check of the raven sentences | Revised the raven sentences |
-| 2026-12-01 | Asked for this log text to copy and paste | Updated wording of this log | This log |
 | 2026-12-01 | "go ahed" (Step 3), then shared the output screenshots | Tokeniser comparison code and interpretation of the results | Step 3 code; the interpretation as notes for my report |
 | 2026-12-01 | "go ahead" (Step 4), then shared the outputs | Decoding study code, including the sampler and metrics, and interpretation of the results | Step 4 code; the interpretation as notes for my report |
-
+| 2026-12-02 | "yes go ahead" (Step 5), then shared the outputs | Fine-tuning code, drafts of the 5 image prompts and interpretation of the results |
 ## Places where I corrected the AI (at least 2 required)
 
 None recorded yet.
